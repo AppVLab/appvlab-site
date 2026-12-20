@@ -1116,3 +1116,60 @@ body:not([data-theme="pc"]) .btn-primary {
   color: var(--muted);
   font-size: 0.95rem;
 }
+
+/* —— Page PrivaCoach : bloc profils —— */
+.pc-profils {
+  padding-bottom: 1rem;
+  background: radial-gradient(70% 40% at 50% 70%, rgba(124, 77, 255, 0.22), transparent 70%);
+}
+
+.pc-profils-grille {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.pc-profils-texte {
+  max-width: 38rem;
+}
+
+.pc-profils-texte h2 {
+  font-size: clamp(1.6rem, 4.5vw, 2.1rem);
+}
+
+.pc-profils-texte p {
+  margin-top: 0.7rem;
+  color: var(--muted);
+}
+
+.pc-profils-visuel {
+  display: flex;
+  justify-content: center;
+}
+
+.pc-profils-telephone {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+@media (min-width: 900px) {
+  .pc-profils {
+    background: radial-gradient(35% 60% at 25% 50%, rgba(124, 77, 255, 0.22), transparent 70%);
+  }
+
+  .pc-profils-grille {
+    grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+    gap: 4rem;
+  }
+
+  .pc-profils-visuel {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .pc-profils-texte {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
