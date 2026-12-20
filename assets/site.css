@@ -1205,3 +1205,98 @@ body:not([data-theme="pc"]) .btn-primary {
 .pc-vision-lien {
   padding-top: 2.5rem;
 }
+
+/* —— Page PrivaCoach : tarifs et offre de lancement —— */
+.pc-tarifs-accroche {
+  margin-top: 0.7rem;
+}
+
+.section-head .pc-tarifs-accroche {
+  color: var(--link);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.2rem, 3.8vw, 1.6rem);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.pc-tarifs {
+  display: grid;
+  gap: 1.75rem 1rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.pc-tarif {
+  display: flex;
+  flex-direction: column;
+}
+
+.pc-tarif-vedette {
+  position: relative;
+  border-color: var(--accent);
+  background: linear-gradient(160deg, rgba(124, 77, 255, 0.2), transparent 60%), var(--card);
+  box-shadow: 0 0 0 1px var(--accent), 0 0 32px rgba(124, 77, 255, 0.25);
+}
+
+.pc-tarif .pc-tarif-badge {
+  position: absolute;
+  top: 0;
+  left: 1.4rem;
+  margin: 0;
+  padding: 0.25rem 0.8rem;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.pc-tarif .pc-tarif-prix {
+  margin-top: 0.9rem;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.9rem, 4vw, 2.3rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.pc-tarif-unite {
+  color: var(--muted);
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.pc-tarif .pc-tarif-sous {
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+}
+
+.pc-tarif .pc-tarif-offre {
+  margin-top: 0.9rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 0.9rem;
+  background: var(--tint);
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.pc-tarifs-note {
+  margin-top: 1.25rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+@media (min-width: 900px) {
+  .pc-tarifs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
