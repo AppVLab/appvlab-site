@@ -1173,3 +1173,35 @@ body:not([data-theme="pc"]) .btn-primary {
     grid-row: 1;
   }
 }
+
+/* —— Page « Notre vision » de PrivaCoach —— */
+.pc-vision {
+  max-width: 40rem;
+}
+
+.pc-vision-citation {
+  margin: 3rem 0 0;
+  padding: 0;
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 5.5vw, 2.4rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  overflow-wrap: break-word;
+}
+
+.pc-vision .section-head .pc-vision-signature {
+  margin-top: 1.25rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+.pc-vision-cta {
+  margin-top: 3rem;
+}
+
+.pc-vision-lien {
+  padding-top: 2.5rem;
+}
