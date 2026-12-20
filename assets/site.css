@@ -1300,3 +1300,22 @@ body:not([data-theme="pc"]) .btn-primary {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* —— Page PrivaCoach : aperçu à 5 écrans —— */
+.pc-apercu-grille > .pc-apercu-item:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc((100% - 1rem) / 2);
+}
+
+@media (min-width: 900px) {
+  .pc-apercu-grille {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .pc-apercu-grille > .pc-apercu-item:last-child:nth-child(odd) {
+    grid-column: auto;
+    justify-self: stretch;
+    width: auto;
+  }
+}
