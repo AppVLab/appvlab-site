@@ -607,6 +607,39 @@ body:not([data-theme="pc"]) .btn-primary {
   font-size: 0.92rem;
 }
 
+.side-box li.side-item-link {
+  padding: 0;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.side-box li.side-item-link a {
+  display: block;
+  padding: 0.75rem 0.9rem;
+  border-radius: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+
+.side-box li.side-item-link .side-cta,
+.side-box li.side-item-link .side-cta span {
+  color: var(--link);
+}
+
+.side-box li.side-item-link:hover {
+  border-color: var(--accent);
+  background: var(--tint);
+}
+
+.side-box li.side-item-link:hover .side-cta,
+.side-box li.side-item-link:hover .side-cta span {
+  color: var(--link-hover);
+}
+
+.side-box li.side-item-link a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
 .contact-grid {
   display: grid;
   gap: 1rem;
