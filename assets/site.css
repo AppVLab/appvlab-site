@@ -1372,3 +1372,37 @@ body:not([data-theme="pc"]) .btn-primary {
     width: auto;
   }
 }
+/* —— Testé avec PrivaCoach (lien affilié) —— */
+.pc-teste {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.pc-teste .pc-teste-autres {
+  font-size: 0.92rem;
+}
+
+.pc-teste-action {
+  display: grid;
+  gap: 0.8rem;
+  justify-items: start;
+}
+
+.pc-teste .pc-teste-mention {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+@media (min-width: 860px) {
+  .pc-teste {
+    grid-template-columns: 1.6fr 1fr;
+    gap: 2.5rem;
+  }
+}
+
+html[lang="en"] .pc-teste {
+  grid-template-columns: 1fr;
+}
