@@ -65,6 +65,7 @@ body[data-theme="pc"] {
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
 }
 
 html[lang="fr"] [data-l="en"],
@@ -228,6 +229,21 @@ a:hover {
 
 .nav a[aria-current="page"] {
   background: var(--tint);
+}
+
+.nav a {
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.nav a:active,
+.lang button:active {
+  background: var(--tint);
+}
+
+.nav a:focus-visible,
+.lang button:focus-visible,
+.btn:focus-visible {
+  border-radius: 999px;
 }
 
 .lang {
