@@ -1413,3 +1413,29 @@ body:not([data-theme="pc"]) .btn-primary {
 html[lang="en"] .pc-teste {
   grid-template-columns: 1fr;
 }
+
+/* —— Marche à suivre pour connecter un bracelet —— */
+.faq .pc-etapes {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0.2rem 1.1rem 0.9rem 2.6rem;
+}
+
+.faq .pc-etapes li {
+  padding-left: 0.3rem;
+}
+
+.faq .pc-etapes li::marker {
+  color: var(--link);
+  font-weight: 800;
+}
+
+.faq .pc-etapes strong {
+  color: var(--ink);
+}
+
+.faq .pc-etapes-note {
+  margin: 0;
+  font-size: 0.92rem;
+}
