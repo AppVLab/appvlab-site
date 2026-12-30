@@ -1389,6 +1389,13 @@ body:not([data-theme="pc"]) .btn-primary {
   justify-items: start;
 }
 
+.pc-teste .pc-teste-soutien {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
 .pc-teste .pc-teste-mention {
   margin: 0;
   font-size: 0.8rem;
